@@ -89,3 +89,5 @@ In order to merge a pull request:
   - yaml files in the test directory are messages meant for publishing
 - Notes about Licensing:
   - Discussion about license at https://github.com/ros-visualization/rviz/issues/1147 concluded that the code is BSD (not BSD + CC, to answer Q3). The code uses the 3-clause BSD license. The icons are under the public domain, see: https://github.com/ros-visualization/rviz/blob/melodic-devel/README.md
+
+When merging a pull request, default to using the "Squash and Merge" option in the GitHub WebUI, in order to make it easier to cherry-pick commits between branches which we do when forward and back porting changes.
