@@ -32,7 +32,7 @@ The "ABI break" label should be used to mark issues and pull requests where this
 
 Notes:
 
-- We have automatic ABI checking on Travis using [moveit_ci](https://github.com/ros-planning/moveit_ci). However, in case of errors, the commandline output is not very helpful. The script can be run locally by following the guidelines [here](https://github.com/ros-planning/moveit_ci/blob/master/README.md#running-locally-for-testing).
+- We have automatic ABI checking on Travis using [moveit_ci](https://github.com/ros-planning/moveit_ci). However, in case of errors, the commandline output is not very helpful. The script can be run locally by following the guidelines [here](https://github.com/ros-planning/moveit_ci/blob/master/README.md#running-locally-for-testing) and subsequently inspecting the generated html report.
 - If an ABI break gets released, ROS buildfarm (currently) will rebuild every package depending on RViz anyway, so it's just off-buildfarm packages that break (or users that only update rviz package).
 - There was one occasion where we decided against abi-checker's result because it might be an issue on other compilers: https://github.com/ros-visualization/rviz/pull/1221
 
@@ -63,7 +63,9 @@ But here are some notes on things that are optional from the tutorial:
   - link to github issues and pull requests properly
   - ok to leave messages about back-ported or forward-ported features
 
-Make sure to do an acceptance test before releasing, just compile the "tip" of the branch and make sure rviz runs and can do basic stuff (I usually use the navigation tutorials, e.g. `roslaunch navigation_stage move_base_amcl_2.5cm.launch`).
+Make sure to do an acceptance test before releasing, just compile the "tip" of the branch and make sure rviz runs and can do basic stuff:
+- run the visualization tutorials, e.g. `rosrun interactive_marker_tutorials basic_controls`
+- run the navigation tutorials, e.g. `roslaunch navigation_stage move_base_amcl_2.5cm.launch`
 
 ### Releasing to a new distro for the first time
 
