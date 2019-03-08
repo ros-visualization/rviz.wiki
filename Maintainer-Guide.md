@@ -32,7 +32,7 @@ The "ABI break" label should be used to mark issues and pull requests where this
 
 Notes:
 
-- A PR was opened to add automatic ABI checking (https://github.com/ros-visualization/rviz/pull/1198) using ros-industrial/industrial_ci's script, but it took too long to run in travis so the PR wasn't merged. The script can be run locally by adding the `travis_config.yml` from that PR to the rviz repo and calling `industrial_ci/scripts/run_travis -`
+- We have automatic ABI checking on Travis using [moveit_ci](https://github.com/ros-planning/moveit_ci). However, in case of errors, the commandline output is not very helpful. The script can be run locally by following the guidelines [here](https://github.com/ros-planning/moveit_ci/blob/master/README.md#running-locally-for-testing).
 - If an ABI break gets released, ROS buildfarm (currently) will rebuild every package depending on RViz anyway, so it's just off-buildfarm packages that break (or users that only update rviz package).
 - There was one occasion where we decided against abi-checker's result because it might be an issue on other compilers: https://github.com/ros-visualization/rviz/pull/1221
 
