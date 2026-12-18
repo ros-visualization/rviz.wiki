@@ -2,18 +2,18 @@
 
 - **Note:** This tutorial assumes that you have completed the previous
   tutorials:
-  [Markers: Basic Shapes](tutorial_basic_shapes.md).
+  [Markers: Basic Shapes](tutorial_basic_shapes).
 - **Description:** Teaches how to use the
   [visualization_msgs/msg/Marker](https://docs.ros.org/en/rolling/p/visualization_msgs/msg/Marker.html)
   message to send points and lines to rviz.
 - **Tutorial Level:** BEGINNER
 - **Next Tutorial:**
-  [Interactive Markers: Getting Started](tutorial_interactive_markers_getting_started.md)
+  [Interactive Markers: Getting Started](tutorial_interactive_markers_getting_started)
 
 ### Intro
 
 In the
-[Markers: Basic Shapes](tutorial_basic_shapes.md)
+[Markers: Basic Shapes](tutorial_basic_shapes)
 you learned how to send simple shapes to rviz using visualization
 markers. You can send more than just simple shapes though, and this
 tutorial will introduce you to the `POINTS`, `LINE_STRIP` and

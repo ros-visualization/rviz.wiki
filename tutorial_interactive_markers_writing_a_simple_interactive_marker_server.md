@@ -6,14 +6,14 @@
   server which manages a single interactive marker.
 - **Tutorial Level:** BEGINNER
 - **Next Tutorial:**
-  [Interactive Markers: Basic Controls](tutorial_interactive_markers_basic_controls.md)
+  [Interactive Markers: Basic Controls](tutorial_interactive_markers_basic_controls)
 
 ### The simple_marker tutorial explained
 
 If you run the simple_marker example from
 [interactive_marker_tutorials](https://index.ros.org/p/interactive_marker_tutorials)
 as described in the
-[previous tutorial](tutorial_interactive_markers_getting_started.md),
+[previous tutorial](tutorial_interactive_markers_getting_started),
 you will see this in RViz:
 
 ![The simple_marker example showing in RViz](<doc/rviz_Tutorials_Interactive Markers: Writing a Simple Interactive Marker Server_simple_marker.png>)
@@ -116,4 +116,4 @@ it will incorporate it into it's publicly visible set of interactive
 markers and send it to all connected clients.
 
 That's all there is. You are now ready to go on to the next tutorial:
-[Interactive Markers: Basic Controls](tutorial_interactive_markers_basic_controls.md).
+[Interactive Markers: Basic Controls](tutorial_interactive_markers_basic_controls).

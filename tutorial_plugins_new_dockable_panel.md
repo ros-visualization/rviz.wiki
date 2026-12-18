@@ -4,7 +4,7 @@
   dock-able Panel widget to RViz.
 - **Tutorial Level:** INTERMEDIATE
 - **Next Tutorial:**
-  [Plugins: New Tool Type](tutorial_plugins_new_tool_type.md)
+  [Plugins: New Tool Type](tutorial_plugins_new_tool_type)
 
 
 

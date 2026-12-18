@@ -2,7 +2,7 @@
 
 The **GridCells** display shows a [nav_msgs/GridCells](https://docs.ros.org/en/rolling/p/nav_msgs/msg/GridCells.html) message as upward-facing billboards.
 
-![GridCells display](../doc/GridCells.png)
+![GridCells display](doc/GridCells.png)
 
 | Property | Description | Valid values | Default |
 | --- | --- | --- | --- |

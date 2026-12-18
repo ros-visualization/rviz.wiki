@@ -2,7 +2,7 @@
 
 The **Pose Array** display shows a [geometry_msgs/PoseArray](https://docs.ros.org/en/rolling/p/geometry_msgs/msg/PoseArray.html) message as a collection of 2D or 3D arrows, or coordinate axes.
 
-![Pose array with 2D arrows](../doc/PoseArray.png)
+![Pose array with 2D arrows](doc/PoseArray.png)
 
 | Property | Description | Valid values | Default |
 | --- | --- | --- | --- |
@@ -23,7 +23,7 @@ The arrows point in the X direction of each pose, with the arrow face orthogonal
 
 This representation is similar to arrows from a [visualization_msgs/Marker](https://docs.ros.org/en/rolling/p/visualization_msgs/msg/Marker.html). Arrows point in the X direction of each pose.
 
-![Pose array with 3D arrows](../doc/pose_array_arrows.png)
+![Pose array with 3D arrows](doc/pose_array_arrows.png)
 
 | Property     | Description                    | Valid values             | Default      |
 |--------------|--------------------------------|--------------------------|--------------|
@@ -38,7 +38,7 @@ This representation is similar to arrows from a [visualization_msgs/Marker](http
 
 The poses can also be represented as coordinate axes.
 
-![Pose array with coordinate axes](../doc/pose_array_axes.png)
+![Pose array with coordinate axes](doc/pose_array_axes.png)
 
 | Property | Description | Default |
 | --- | --- | --- |

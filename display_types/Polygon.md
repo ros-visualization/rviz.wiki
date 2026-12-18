@@ -2,7 +2,7 @@
 
 The **Polygon** display shows a [geometry_msgs/PolygonStamped](https://docs.ros.org/en/rolling/p/geometry_msgs/msg/PolygonStamped.html) message as a line strip, reconnecting the last point to the first.
 
-![Polygon display](../doc/Polygon.png)
+![Polygon display](doc/Polygon.png)
 
 | Property | Description | Valid values | Default |
 | --- | --- | --- | --- |

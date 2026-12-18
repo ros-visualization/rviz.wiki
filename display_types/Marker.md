@@ -1,8 +1,8 @@
 # Markers
 
-The **Markers** display allows programs to add primitive shapes to the 3D view by publishing [visualization_msgs/Marker](https://docs.ros.org/en/rolling/p/visualization_msgs/msg/Marker.html) or [visualization_msgs/MarkerArray](https://docs.ros.org/en/rolling/p/visualization_msgs/msg/MarkerArray.html) messages. See the [Markers: Sending Basic Shapes tutorial](../tutorial_basic_shapes.md).
+The **Markers** display allows programs to add primitive shapes to the 3D view by publishing [visualization_msgs/Marker](https://docs.ros.org/en/rolling/p/visualization_msgs/msg/Marker.html) or [visualization_msgs/MarkerArray](https://docs.ros.org/en/rolling/p/visualization_msgs/msg/MarkerArray.html) messages. See the [Markers: Sending Basic Shapes tutorial](../tutorial_basic_shapes).
 
-![Markers display](../doc/Markers.png)
+![Markers display](doc/Markers.png)
 
 | Property | Description | Valid values | Default |
 | --- | --- | --- | --- |
@@ -72,7 +72,7 @@ The timestamp above is `ros::Time()`, or time zero. RViz treats it specially and
 
 ### Arrow (`ARROW=0`)
 
-![Arrow marker](../doc/ArrowMarker.png)
+![Arrow marker](doc/ArrowMarker.png)
 
 An arrow can be specified by pose/orientation or by start/end points:
 
@@ -81,61 +81,61 @@ An arrow can be specified by pose/orientation or by start/end points:
 
 ### Cube (`CUBE=1`)
 
-![Cube marker](../doc/CubeMarker.png)
+![Cube marker](doc/CubeMarker.png)
 
 The pivot is at the center of the cube.
 
 ### Sphere (`SPHERE=2`)
 
-![Sphere marker](../doc/SphereMarker.png)
+![Sphere marker](doc/SphereMarker.png)
 
 The pivot is at the center of the sphere. `scale.x`, `scale.y`, and `scale.z` set its diameters along each axis; different values produce an ellipsoid.
 
 ### Cylinder (`CYLINDER=3`)
 
-![Cylinder marker](../doc/CylinderMarker.png)
+![Cylinder marker](doc/CylinderMarker.png)
 
 The pivot is at the center of the cylinder. `scale.x` and `scale.y` set its diameters (different values produce an ellipse), and `scale.z` sets its height.
 
 ### Line Strip (`LINE_STRIP=4`)
 
-![Line strip marker](../doc/LineStripMarker.png)
+![Line strip marker](doc/LineStripMarker.png)
 
 Draws a line between each pair of consecutive points: 0-1, 1-2, 2-3, and so on. Only `scale.x` is used, controlling line width. The marker pose is still applied to the points relative to the header frame. Since visualization 1.1, the `colors` field can optionally specify per-vertex colors.
 
 ### Line List (`LINE_LIST=5`)
 
-![Line list marker](../doc/LineListMarker.png)
+![Line list marker](doc/LineListMarker.png)
 
 Draws a line between each pair of points: 0-1, 2-3, 4-5, and so on. Only `scale.x` is used, controlling line width. The marker pose is still applied to the points relative to the header frame. Since visualization 1.1, per-vertex colors can be specified; each line segment interpolates color from its start to end point.
 
 ### Cube List (`CUBE_LIST=6`)
 
-![Cube list marker](../doc/CubeListMarker.png)
+![Cube list marker](doc/CubeListMarker.png)
 
 A cube list has the same properties for every cube except position. It uses `points` for cube positions and all cubes must have the same scale. Using a list allows RViz to batch rendering and is much faster than individual markers or a MarkerArray. Since visualization 1.1, `colors` can specify per-cube colors.
 
 ### Sphere List (`SPHERE_LIST=7`)
 
-![Sphere list marker](../doc/SphereListMarker.png)
+![Sphere list marker](doc/SphereListMarker.png)
 
 A sphere list has the same properties for every sphere except position. It uses `points` for sphere positions and all spheres must have the same scale. Using a list allows RViz to batch rendering and is much faster than individual markers or a MarkerArray. Since visualization 1.1, `colors` can specify per-sphere colors. The marker pose is still applied to the points.
 
 ### Points (`POINTS=8`)
 
-![Points marker](../doc/PointsMarker.png)
+![Points marker](doc/PointsMarker.png)
 
 Uses the `points` field. `scale.x` sets point width and `scale.y` sets point height. The marker pose is still applied to the points. Since visualization 1.1, `colors` can specify per-point colors.
 
 ### View-Oriented Text (`TEXT_VIEW_FACING=9`, 1.1+)
 
-![View-oriented text marker](../doc/text_view_facing_marker.png)
+![View-oriented text marker](doc/text_view_facing_marker.png)
 
 Displays text at a 3D position, always oriented to face the view. It uses the `text` field; only `scale.z` is used, setting the height of an uppercase "A".
 
 ### Mesh Resource (`MESH_RESOURCE=10`, 1.1+)
 
-![Mesh resource marker](../doc/mesh_resource_marker.png)
+![Mesh resource marker](doc/mesh_resource_marker.png)
 
 Uses the `mesh_resource` field. Supported mesh types include binary STL and Ogre `.mesh` (visualization 1.0), with COLLADA `.dae` added in 1.1. The URI uses `resource_retriever` syntax, including `package://`.
 
@@ -143,7 +143,7 @@ Mesh scale is relative: `(1, 1, 1)` displays the size specified in the mesh file
 
 ### Triangle List (`TRIANGLE_LIST=11`, 1.1+)
 
-![Triangle list marker](../doc/triangle_list_marker.png)
+![Triangle list marker](doc/triangle_list_marker.png)
 
 Uses `points` and optionally `colors`. Every group of three points forms a triangle: 0-1-2, 3-4-5, and so on. The marker pose and scale are still applied to the points relative to the header frame.
 

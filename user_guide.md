@@ -3,7 +3,7 @@
 ### Troubleshooting
 
 If you're running into problems and have not seen the answer below, try
-the [Troubleshooting Page](troubleshooting.md)
+the [Troubleshooting Page](troubleshooting)
 
 ### Install or build rviz
 
@@ -363,8 +363,8 @@ display anything, but will keep their settings:
 
 If you're a programmer and are looking to write a plugin, take a look
 at the plugin tutorials:
-[Plugins: New Display Type](tutorial_plugins_new_display_type.md)
+[Plugins: New Display Type](tutorial_plugins_new_display_type)
 ,
-[Plugins: New Dockable Panel](tutorial_plugins_new_dockable_panel.md)
+[Plugins: New Dockable Panel](tutorial_plugins_new_dockable_panel)
 and
-[Plugins: New Tool Type](tutorial_plugins_new_tool_type.md)
+[Plugins: New Tool Type](tutorial_plugins_new_tool_type)

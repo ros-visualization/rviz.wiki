@@ -2,7 +2,7 @@
 
 The **Grid** display shows a grid of lines centered at the origin of the target frame.
 
-![Grid display](../doc/Grid.png)
+![Grid display](doc/Grid.png)
 
 | Property | Description | Valid values | Default |
 | --- | --- | --- | --- |

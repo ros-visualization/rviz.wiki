@@ -2,7 +2,7 @@
 
 The **Effort** display shows a [sensor_msgs/JointState](https://docs.ros.org/en/rolling/p/sensor_msgs/msg/JointState.html) effort message as circled arrows around each revolute joint in the robot.
 
-![Effort display](../doc/Effort.png)
+![Effort display](doc/Effort.png)
 
 | Property | Description | Valid values | Default |
 | --- | --- | --- | --- |

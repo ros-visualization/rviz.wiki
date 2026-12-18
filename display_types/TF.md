@@ -2,7 +2,7 @@
 
 The **TF** display shows the [tf](https://wiki.ros.org/tf) transform tree. It can show frame names, frame axes, and arrows from each frame to its parent. When axes are shown, X is red, Y is green, and Z is blue.
 
-![TF display](../doc/TF.png)
+![TF display](doc/TF.png)
 
 | Property | Description | Valid values | Default |
 | --- | --- | --- | --- |

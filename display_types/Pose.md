@@ -2,7 +2,7 @@
 
 The **Pose** display shows a [geometry_msgs/PoseStamped](https://docs.ros.org/en/rolling/p/geometry_msgs/msg/PoseStamped.html) message as either an arrow or a set of axes.
 
-![Pose display](../doc/Pose.png)
+![Pose display](doc/Pose.png)
 
 | Property | Description | Valid values | Default |
 | --- | --- | --- | --- |

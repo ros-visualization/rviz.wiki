@@ -1,6 +1,6 @@
 # Twist
 
-The **Twist** display shows a [geometry_msgs/TwistStamped](https://docs.ros.org/en/rolling/p/geometry_msgs/msg/TwistStamped.html) message as an arrow for its linear component and an arrow with circles for its angular component. Its rendering is similar to the [Wrench](Wrench.md) display.
+The **Twist** display shows a [geometry_msgs/TwistStamped](https://docs.ros.org/en/rolling/p/geometry_msgs/msg/TwistStamped.html) message as an arrow for its linear component and an arrow with circles for its angular component. Its rendering is similar to the [Wrench](Wrench) display.
 
 | Property | Description | Valid values | Default |
 | --- | --- | --- | --- |

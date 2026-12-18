@@ -4,7 +4,7 @@
   capability to RViz.
 - **Tutorial Level:** INTERMEDIATE
 - **Next Tutorial:**
-  [Plugins: New Dockable Panel](tutorial_plugins_new_dockable_panel.md)
+  [Plugins: New Dockable Panel](tutorial_plugins_new_dockable_panel)
 
 
 

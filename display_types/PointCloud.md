@@ -2,7 +2,7 @@
 
 The **Point Cloud** display shows data from the legacy [`sensor_msgs/PointCloud`](https://docs.ros.org/en/rolling/p/sensor_msgs/msg/PointCloud.html) message. **Point Cloud2** displays the recommended [`sensor_msgs/PointCloud2`](https://docs.ros.org/en/rolling/p/sensor_msgs/msg/PointCloud2.html) message. PointCloud2 is compatible with the [Point Cloud Library](https://index.ros.org/p/pcl/)'s native [`pcl::PointCloud<T>`](https://www.ros.org/doc/api/pcl/html/classpcl_1_1PointCloud.html) type when published using [pcl_ros](https://index.ros.org/p/pcl_ros/).
 
-![Point Cloud display](../doc/PointCloud.png)
+![Point Cloud display](doc/PointCloud.png)
 
 | Property | Description | Valid values | Default |
 | --- | --- | --- | --- |
@@ -25,25 +25,25 @@ The **Point Cloud** display shows data from the legacy [`sensor_msgs/PointCloud`
 
 Points have a fixed on-screen size, currently 3 by 3 pixels. This can make more detail visible from far away, while point density appears to decrease as you get closer.
 
-![Points rendering style](../doc/Points.png)
+![Points rendering style](doc/Points.png)
 
 ### Billboards
 
 Billboards are camera-facing quads with real-world size.
 
-![Billboards rendering style](../doc/Billboards.png)
+![Billboards rendering style](doc/Billboards.png)
 
 ### Billboard Spheres
 
 Billboard Spheres look like spheres and provide contrast to help distinguish individual points when they overlap.
 
-![Billboard Spheres rendering style](../doc/BillboardSpheres.png)
+![Billboard Spheres rendering style](doc/BillboardSpheres.png)
 
 ### Boxes
 
 Boxes are cubes in the world.
 
-![Boxes rendering style](../doc/Boxes.png)
+![Boxes rendering style](doc/Boxes.png)
 
 ## Channels
 

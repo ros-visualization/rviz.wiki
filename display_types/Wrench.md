@@ -2,7 +2,7 @@
 
 The **Wrench** display shows a [geometry_msgs/WrenchStamped](https://docs.ros.org/en/rolling/p/geometry_msgs/msg/WrenchStamped.html) message as an arrow for force and an arrow with circles for torque.
 
-![Wrench display](../doc/Wrench.png)
+![Wrench display](doc/Wrench.png)
 
 | Property | Description | Valid values | Default |
 | --- | --- | --- | --- |

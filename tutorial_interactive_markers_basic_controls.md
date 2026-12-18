@@ -6,7 +6,7 @@
   tutorial code works.
 - **Tutorial Level:** BEGINNER
 - **Next Tutorial:**
-  [Plugins: New Display Type](tutorial_plugins_new_display_type.md)
+  [Plugins: New Display Type](tutorial_plugins_new_display_type)
 
 ### The basic_controls tutorial explained
 

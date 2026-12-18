@@ -2,7 +2,7 @@
 
 The **Robot Model** display shows a robot's links, defined by a [URDF](https://wiki.ros.org/urdf), in poses determined by the [tf](https://wiki.ros.org/tf) transform tree.
 
-![Robot Model display](../doc/RobotModel.png)
+![Robot Model display](doc/RobotModel.png)
 
 | Property | Description | Valid values | Default |
 | --- | --- | --- | --- |

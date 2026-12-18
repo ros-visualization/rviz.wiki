@@ -1,6 +1,6 @@
 # Range
 
-![Range display](../doc/RangeDisplay.png)
+![Range display](doc/RangeDisplay.png)
 
 The **Range** display shows [sensor_msgs/Range](https://docs.ros.org/en/rolling/p/sensor_msgs/msg/Range.html) measurements as cones. Each cone starts at the origin of the frame in the message header and fans out in that frame's +X direction.
 

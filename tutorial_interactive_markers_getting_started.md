@@ -6,7 +6,7 @@
   and teaches you some of the basic concepts.
 - **Tutorial Level:** BEGINNER
 - **Next Tutorial:**
-  [Interactive Markers: Writing a Simple Interactive Marker Server](tutorial_interactive_markers_writing_a_simple_interactive_marker_server.md)
+  [Interactive Markers: Writing a Simple Interactive Marker Server](tutorial_interactive_markers_writing_a_simple_interactive_marker_server)
 
 ### Intro
 
@@ -125,7 +125,7 @@ Code (Python)
 <https://github.com/ros-visualization/visualization_tutorials/blob/indigo-devel/interactive_marker_tutorials/scripts/simple_marker.py>
 
 This example will display a minimalist marker in RViz. See
-[Writing a Simple Interactive Marker Server](tutorial_interactive_markers_writing_a_simple_interactive_marker_server.md)
+[Writing a Simple Interactive Marker Server](tutorial_interactive_markers_writing_a_simple_interactive_marker_server)
 for more details.
 
 ![width=100%](doc/simple_marker.png)
@@ -142,7 +142,7 @@ Code (Python):
 
 Displays a selection of interactive markers that can be manipulated in
 different ways. It is explained in more detail in the
-[Basic Controls](tutorial_interactive_markers_basic_controls.md)
+[Basic Controls](tutorial_interactive_markers_basic_controls)
 tutorial.
 
 ![width=100%](doc/basic_controls.png)

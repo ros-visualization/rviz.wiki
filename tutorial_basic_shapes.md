@@ -7,7 +7,7 @@
   messages to send basic shapes (cube, sphere, cylinder, arrow) to rviz.
 - **Tutorial Level:** BEGINNER
 - **Next Tutorial:**
-  [Markers: Points and Lines](tutorial_markers_points_and_lines.md)
+  [Markers: Points and Lines](tutorial_markers_points_and_lines)
 
 ### Intro
 

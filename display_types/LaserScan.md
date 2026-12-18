@@ -2,7 +2,7 @@
 
 The **Laser Scan** display shows data from a [`sensor_msgs/LaserScan`](https://docs.ros.org/en/rolling/p/sensor_msgs/msg/LaserScan.html) message.
 
-![Laser Scan display](../doc/LaserScan.png)
+![Laser Scan display](doc/LaserScan.png)
 
 | Property | Description | Valid values | Default |
 | --- | --- | --- | --- |
@@ -25,25 +25,25 @@ The **Laser Scan** display shows data from a [`sensor_msgs/LaserScan`](https://d
 
 Points have a fixed on-screen size, currently 3 by 3 pixels. This can make more detail visible from far away, while point density appears to decrease as you get closer.
 
-![Points rendering style](../doc/Points.png)
+![Points rendering style](doc/Points.png)
 
 ### Billboards
 
 Billboards are camera-facing quads with real-world size.
 
-![Billboards rendering style](../doc/Billboards.png)
+![Billboards rendering style](doc/Billboards.png)
 
 ### Billboard Spheres
 
 Billboard Spheres look like spheres and provide contrast to help distinguish individual points when they overlap.
 
-![Billboard Spheres rendering style](../doc/BillboardSpheres.png)
+![Billboard Spheres rendering style](doc/BillboardSpheres.png)
 
 ### Boxes
 
 Boxes are cubes in the world.
 
-![Boxes rendering style](../doc/Boxes.png)
+![Boxes rendering style](doc/Boxes.png)
 
 ## Channels
 

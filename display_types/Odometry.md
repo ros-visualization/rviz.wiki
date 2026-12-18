@@ -2,7 +2,7 @@
 
 The **Odometry** display accumulates [nav_msgs/Odometry](https://docs.ros.org/en/rolling/p/nav_msgs/msg/Odometry.html) messages over time, showing them as arrows.
 
-![Odometry display](../doc/Odometry.png)
+![Odometry display](doc/Odometry.png)
 
 | Property | Description | Valid values | Default |
 | --- | --- | --- | --- |

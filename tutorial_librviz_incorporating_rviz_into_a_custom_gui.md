@@ -4,4 +4,4 @@
   visualization widget.
 - **Tutorial Level:** INTERMEDIATE
 - **Next Tutorial:**
-  [Rviz in Stereo](tutorial_rviz_in_stereo.md)
+  [Rviz in Stereo](tutorial_rviz_in_stereo)

@@ -2,7 +2,7 @@
 
 The **Camera** display creates a new rendering window from the perspective of a camera and overlays the camera image. The subscribed [sensor_msgs/Image](https://docs.ros.org/en/rolling/p/sensor_msgs/msg/Image.html) topic must be part of a camera and have a corresponding [sensor_msgs/CameraInfo](https://docs.ros.org/en/rolling/p/sensor_msgs/msg/CameraInfo.html) topic named `camera_info`. For example:
 
-![Camera display](../doc/Camera.png)
+![Camera display](doc/Camera.png)
 
 ```text
 /wide_stereo/left/image_rect

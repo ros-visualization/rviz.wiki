@@ -2,7 +2,7 @@
 
 The **Point** display shows a [geometry_msgs/PointStamped](https://docs.ros.org/en/rolling/p/geometry_msgs/msg/PointStamped.html) message as a sphere.
 
-![Point display](../doc/Point.png)
+![Point display](doc/Point.png)
 
 | Property | Description | Valid values | Default |
 | --- | --- | --- | --- |
