@@ -8,6 +8,4 @@
 
 
 
-```wiki
-This tutorial can be found here: http://docs.ros.org/noetic/api/rviz_plugin_tutorials/html/display_plugin_tutorial.html
-```
+This tutorial can be found [here](http://docs.ros.org/noetic/api/rviz_plugin_tutorials/html/display_plugin_tutorial.html).

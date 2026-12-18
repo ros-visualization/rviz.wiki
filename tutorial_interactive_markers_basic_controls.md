@@ -22,14 +22,14 @@ show you how the coordinate frame of the Interactive Marker moves.
 
 ### Simple 6-DOF control
 
-![The structure of an \[\[https://docs.ros.org/en/rolling/p/visualization_msgs/msg/InteractiveMarker.html\|visualization_msgs/msg/InteractiveMarker\]\] message](doc/6dof.png)
+![Interactive marker control in RViz](doc/6dof.png)
 
 This shows how to control all 6 degrees of freedom using 6 separate
 controls. Use the rings to rotate and the arrows to move the structure.
 
 ### Simple 6-DOF control (fixed orientation)
 
-![The structure of an \[\[https://docs.ros.org/en/rolling/p/visualization_msgs/msg/InteractiveMarker.html\|visualization_msgs/msg/InteractiveMarker\]\] message](doc/6dof2.png)
+![Interactive marker control in RViz](doc/6dof2.png)
 
 Identical to the 6-DOF control, with the exception that the orientation
 of the controls will stay fixed, independent of the orientation of the
@@ -176,7 +176,7 @@ quaternions, you can verify that the specified orientation is correct.
 
 ### 3D Controls
 
-![The structure of an \[\[https://docs.ros.org/en/rolling/p/visualization_msgs/msg/InteractiveMarker.html\|visualization_msgs/msg/InteractiveMarker\]\] message](doc/move_rotate_3D.png)
+![Interactive marker control in RViz](doc/move_rotate_3D.png)
 
 These new marker types support various kinds of 3D motion with a mouse.
 
@@ -199,7 +199,7 @@ See <http://www.ros.org/wiki/interaction_cursor_rviz>.
 
 ### 6-DOF (Arbitrary Axes)
 
-![The structure of an \[\[https://docs.ros.org/en/rolling/p/visualization_msgs/msg/InteractiveMarker.html\|visualization_msgs/msg/InteractiveMarker\]\] message](doc/random_dof.png)
+![Interactive marker control in RViz](doc/random_dof.png)
 
 Shows that controls are not limited to the unit axes but can work on any
 arbitrary orientation.
@@ -250,7 +250,7 @@ when creating an interactive marker.
 
 ### View-Facing 6-DOF
 
-![The structure of an \[\[https://docs.ros.org/en/rolling/p/visualization_msgs/msg/InteractiveMarker.html\|visualization_msgs/msg/InteractiveMarker\]\] message](doc/view_facing.png)
+![Interactive marker control in RViz](doc/view_facing.png)
 
 This interactive marker can move and rotate in all directions. In
 contrast to the previous examples, it does that using only two controls.
@@ -305,7 +305,7 @@ void makeViewFacingMarker( const tf::Vector3& position )
 
 ### Quadrocopter
 
-![The structure of an \[\[https://docs.ros.org/en/rolling/p/visualization_msgs/msg/InteractiveMarker.html\|visualization_msgs/msg/InteractiveMarker\]\] message](doc/quadrocopter.png)
+![Interactive marker control in RViz](doc/quadrocopter.png)
 
 This interactive marker has a constrained set of 4 degrees of freedom.
 It can rotate around the z axis and move in all 3 dimensions. It it
@@ -359,7 +359,7 @@ to MOVE_ROTATE.
 
 ### Chess Piece
 
-![The structure of an \[\[https://docs.ros.org/en/rolling/p/visualization_msgs/msg/InteractiveMarker.html\|visualization_msgs/msg/InteractiveMarker\]\] message](doc/chess_piece.png)
+![Interactive marker control in RViz](doc/chess_piece.png)
 
 Click and drag the box or the surrounding Ring to move it in the x-y
 plane. Once you let go of the mouse button, it will snap to one of the
@@ -446,7 +446,7 @@ void alignMarker( const visualization_msgs::InteractiveMarkerFeedbackConstPtr &f
 
 ### Pan / Tilt
 
-![The structure of an \[\[https://docs.ros.org/en/rolling/p/visualization_msgs/msg/InteractiveMarker.html\|visualization_msgs/msg/InteractiveMarker\]\] message](doc/pan_tilt.png)
+![Interactive marker control in RViz](doc/pan_tilt.png)
 
 This example shows that you can combine frame aligned and
 fixed-orientation controls in one Interactive Marker. The Pan control

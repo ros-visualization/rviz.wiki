@@ -107,32 +107,6 @@ A configuration contains:
 - Tool properties
 - Camera type + settings for the initial viewpoint
 
-
-
-```wiki
-Note: With RViz for Groovy the configuration file format has changed, from `.vcg`/INI to `.rviz`/YAML, probably also the internal config mechanism. Unfortunately "the RViz in Groovy is not backwards compatible" ([[http://answers.ros.org/question/53689/rviz-vcg-vs-rviz-fuerte-vs-groovy/|related question]]). So there is no way of opening or converting old .rviz config files in Groovy's RViz.
-```
-
-
-
-#### 0.4 and above
-
-The global/local configs (referenced below) have been removed, in favor
-of a "Recent Configs" menu:
-
-![attachment:recent_configs.png](doc/recent_configs.png)
-
-#### 0.3 and below
-
-There are also some built-in configurations available:
-
-![attachment:global_configs.png](doc/global_configs.png)
-
-If you save a config in the default folder, it will also show up in the
-"Local Configs" list:
-
-![attachment:local_configs.png](doc/local_configs.png)
-
 ### Views Panel
 
 There are a number of different camera types available in the

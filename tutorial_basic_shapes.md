@@ -12,7 +12,7 @@
 ### Intro
 
 Unlike other displays, the
-[Marker Display](#displaytypesmarker) lets you
+[Marker Display](Marker) lets you
 visualize data in rviz without rviz knowing anything about interpreting
 that data. Instead, primitive objects are sent to the display through
 [visualization_msgs/msg/Marker](https://docs.ros.org/en/rolling/p/visualization_msgs/msg/Marker.html)
@@ -31,25 +31,11 @@ package offers convenience functions for C++ users.
 ### Create a Package
 
 Before getting started, let's create a package called
-`using_markers`, somewhere in your package path:
+`using_markers`, somewhere in your package path.
 
-
-
-```
-{#!wiki buildsystem catkin
-{{{
+```bash
 catkin_create_pkg using_markers roscpp visualization_msgs
 ```
-
- }}}} 
-
-```
-{#!wiki buildsystem rosbuild
-{{{
-roscreate-pkg using_markers roscpp visualization_msgs
-```
-
- }}}}
 
 ### Sending Markers
 
@@ -181,28 +167,13 @@ int main( int argc, char** argv )
 
 
 
-Now edit the `CMakeLists.txt` file in your `using_markers` package,
-and add:
+Now edit the `CMakeLists.txt` file in your `using_markers` package
+and add the appropriate lines at the bottom.
 
-
-
-```
-{#!wiki buildsystem rosbuild
-{{{
-rosbuild_add_executable(basic_shapes src/basic_shapes.cpp)
-```
-
- }}}} 
-
-```
-{#!wiki buildsystem catkin
-{{{
+```cmake
 add_executable(basic_shapes src/basic_shapes.cpp)
 target_link_libraries(basic_shapes ${catkin_LIBRARIES})
 ```
-
- }}}} to the
-bottom.
 
 #### The Code Explained
 
@@ -422,26 +393,10 @@ set what the next shape to publish will be.
 
 #### Building the Code
 
-You should be able to build the code with:
-
-
-
-```
-{#!wiki buildsystem catkin
-{{{
+```bash
 $ cd %TOP_DIR_YOUR_CATKIN_WORKSPACE%
 $ catkin_make
 ```
-
- }}}} 
-
-```
-{#!wiki buildsystem rosbuild
-{{{
-rosmake using_markers
-```
-
- }}}}
 
 #### Running the Code
 
@@ -458,15 +413,8 @@ rosrun using_markers basic_shapes
 ### Viewing the Markers
 
 Now that you're publishing markers, you need to set rviz up to view
-them. First, make sure rviz is built:
-
-
-
-```
-rosmake rviz
-```
-
- Now, run rviz:
+them. Make sure rviz is installed or built as described in the
+[User's Guide](user_guide), then run it:
 
 
 
@@ -475,18 +423,11 @@ rosrun using_markers basic_shapes
 rosrun rviz rviz
 ```
 
- If you've never used rviz before, please see
-the [User's Guide](#userguide) to get you started.
+Because we don't have any [tf](https://wiki.ros.org/tf) transforms set up,
+first set the [Fixed Frame](user_guide#FixedFrame) to the frame used by
+the marker above, `/my_frame`.
 
-
-
-```wiki
-The first thing to do, because we don't have any [[tf]] transforms setup, is to set the [[rviz/UserGuide#Frames|Fixed Frames]] to the frame we set the marker to above, `/my_frame`. In order to do so, set the Fixed Frame field to "/my_frame".
-```
-
-
-
-Next add a [Markers](#displaytypesmarker) display.
+Next add a [Markers](Marker) display.
 Notice that the default topic specified, `visualization_marker`, is
 the same as the one being published.
 
@@ -497,4 +438,4 @@ second: ![Basic Shapes](doc/basic_shapes_tutorial.png)
 
 For more information on the different types of markers beyond the ones
 shown here, please see the
-[Markers Display Page](#displaytypesmarker)
+[Markers Display Page](Marker)

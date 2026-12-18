@@ -8,6 +8,4 @@
 
 
 
-```wiki
 This tutorial has not been ported to Noetic.
-```

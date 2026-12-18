@@ -24,7 +24,7 @@ marker, can consist of several regular markers
 ([visualization_msgs/msg/Marker](https://docs.ros.org/en/rolling/p/visualization_msgs/msg/Marker.html))
 and can each have a different function.
 
-![The structure of an \[\[https://docs.ros.org/en/rolling/p/visualization_msgs/msg/InteractiveMarker.html\|visualization_msgs/msg/InteractiveMarker\]\] message](doc/interactive_marker_structure.png)
+![The structure of an InteractiveMarker message](doc/interactive_marker_structure.png)
 
 If you want to create a node providing a set of interactive markers, you
 need to instantiate an `InteractiveMarkerServer` object. This will

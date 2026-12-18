@@ -18,7 +18,7 @@ you learned how to send simple shapes to rviz using visualization
 markers. You can send more than just simple shapes though, and this
 tutorial will introduce you to the `POINTS`, `LINE_STRIP` and
 `LINE_LIST` marker types. For a full list of types, see the
-[Marker Display page](#displaytypesmarker).
+[Marker Display page](Marker).
 
 ### Using Points, Line Strips, and Line Lists
 
@@ -285,41 +285,19 @@ follows:
 Edit the `CMakeLists.txt` file in your `using_markers` package, and
 add to the bottom:
 
-
-
-```
-{#!wiki buildsystem rosbuild
-{{{
-rosbuild_add_executable(points_and_lines src/points_and_lines.cpp)
-```
-
- Then, 
-
-```
-$ rosmake using_markers
-```
-
- }}}}
-
-
-```
-{#!wiki buildsystem catkin
-{{{
+```cmake
 add_executable(points_and_lines src/points_and_lines.cpp)
 target_link_libraries(points_and_lines ${catkin_LIBRARIES})
 ```
 
- Then, 
-
-```
+Then build:
+```bash
 $ catkin_make
 ```
 
- }}}} Then,
+Then run:
 
-
-
-```
+```bash
 $ rosrun rviz rviz &
 $ rosrun using_markers points_and_lines
 ```
@@ -331,6 +309,6 @@ something like this:
 
 ### Next Steps
 
-The [Marker Display page](#displaytypesmarker) has
+The [Marker Display page](Marker) has
 a list of all the markers and options supported by rviz. Try out some of
 the other markers!
